@@ -10,21 +10,21 @@
       "rollForward": false
     },
     "jetbrains.resharper.globaltools": {
-      "version": "2026.3.0.2",
+      "version": "2026.3.1",
       "commands": [
         "jb"
       ],
       "rollForward": false
     },
     "dotnet-ef": {
-      "version": "11.0.0",
+      "version": "11.0.1",
       "commands": [
         "dotnet-ef"
       ],
       "rollForward": false
     },
     "docfx": {
-      "version": "2.81.0",
+      "version": "2.82.0",
       "commands": [
         "docfx"
       ],
