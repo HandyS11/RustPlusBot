@@ -64,7 +64,7 @@ public static class EventBusConsumption
         ArgumentNullException.ThrowIfNull(handle);
         ArgumentNullException.ThrowIfNull(onHandlerFailure);
 
-        await foreach (var evt in events.ConfigureAwait(false))
+        await foreach (var evt in events.WithCancellation(cancellationToken).ConfigureAwait(false))
         {
             try
             {
