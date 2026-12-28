@@ -16,8 +16,8 @@
     <PackageVersion Include="Persistord.Managed" Version="1.0.0-beta.3" />
     <PackageVersion Include="RustMapsApi" Version="1.0.0-beta.4" />
     <PackageVersion Include="RustMapsApi.Assets" Version="1.0.0-beta.4" />
-    <PackageVersion Include="RustPlusApi" Version="2.0.0-beta.11" />
-    <PackageVersion Include="RustPlusApi.Fcm" Version="2.0.0-beta.11" />
+    <PackageVersion Include="RustPlusApi" Version="2.0.0-beta.12" />
+    <PackageVersion Include="RustPlusApi.Fcm" Version="2.0.0-beta.12" />
     <PackageVersion Include="Serilog.Extensions.Hosting" Version="11.0.1" />
     <PackageVersion Include="Serilog.Settings.Configuration" Version="11.0.1" />
     <PackageVersion Include="Serilog.Sinks.Console" Version="6.1.2" />
@@ -45,8 +45,8 @@
     <!-- Analyzers -->
     <PackageVersion Include="Microsoft.CodeAnalysis.NetAnalyzers" Version="11.0.101" />
     <PackageVersion Include="Microsoft.VisualStudio.Threading.Analyzers" Version="18.13.4" />
-    <PackageVersion Include="Roslynator.Analyzers" Version="5.1.0" />
-    <PackageVersion Include="Roslynator.Formatting.Analyzers" Version="5.1.0" />
+    <PackageVersion Include="Roslynator.Analyzers" Version="5.1.1" />
+    <PackageVersion Include="Roslynator.Formatting.Analyzers" Version="5.1.1" />
     <PackageVersion Include="SonarAnalyzer.CSharp" Version="10.38.0.16364" />
   </ItemGroup>
 </Project>
